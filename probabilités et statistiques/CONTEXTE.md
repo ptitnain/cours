@@ -15,7 +15,7 @@
   - **TD6, Lois continues** (S. Fathi) : exercices sur ces lois (exponentielle et durée de vie, normale...).
   - Support de X. Machu (22/10/2026) : densité, lois uniforme, exponentielle et normale, théorème central limite, correction de continuité, approximations de la binomiale (par Poisson, par la normale).
   - Supplément sur la loi normale, exercices, et **tables** (normale, Student, χ²).
-- `Statistiques Descriptives/` : statistique descriptive univariée (population, échantillon, indicateurs de position et de dispersion, graphiques), TP1 « analyse univariée » en **R**, et **cours « Simulation avec R »** (M. Hassnaoui) : prise en main de R, simulation de lois de probabilité. Les jeux de données `ElevesData.csv` et `EducationUSAData.csv` sont restés sur Moodle.
+- `Statistiques Descriptives/` : statistique descriptive univariée (population, échantillon, indicateurs de position et de dispersion, graphiques), TP1 « analyse univariée » en **R**, et **cours « Simulation avec R »** (M. Hassnaoui) : prise en main de R, simulation de lois de probabilité. Aussi **`Variable-Continue.pdf`** (1 page, scannée) : regroupement d'une variable quantitative continue en classes (entre 5 et 20 classes, formule de Sturges k = 1 + 3,322·log10(n), amplitude a = e/k avec e = xmax − xmin l'étendue), avec une série d'exemple. Les jeux de données `ElevesData.csv` et `EducationUSAData.csv` sont restés sur Moodle.
 - `Exercices supplémentaires/` : applications (loi binomiale, géométrique...).
 - `Fiches de révision/` : **fiche « sur mesure » pour le contrôle du 6 novembre** (axiomes, crible, conditionnement P_A(B), indépendance, toutes les lois discrètes, variables à densité).
 

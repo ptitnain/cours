@@ -42,10 +42,10 @@
     "semantic_hash": "3af834b6c97e1c57e67fc1b07297f464"
   },
   "probabilit\u00e9s et statistiques/CONTEXTE.md": {
-    "mtime": 1795766258.566813,
-    "seen": 1795766508.2036347,
-    "ast_hash": "baf20b201179bcf8880402c880803f03",
-    "semantic_hash": "baf20b201179bcf8880402c880803f03"
+    "mtime": 1795789457.2134142,
+    "seen": 1795789589.5054896,
+    "ast_hash": "20b8499b6d1fbfa9fe3715c6864010f3",
+    "semantic_hash": "20b8499b6d1fbfa9fe3715c6864010f3"
   },
   "r\u00e9seau/CONTEXTE.md": {
     "mtime": 1795709498.37624,
@@ -1114,5 +1114,11 @@
     "seen": 1795767001.946191,
     "ast_hash": "1a2052c8a5cce1b58bc292d03e365679",
     "semantic_hash": "1a2052c8a5cce1b58bc292d03e365679"
+  },
+  "probabilit\u00e9s et statistiques/Statistiques Descriptives/Variable-Continue.pdf": {
+    "mtime": 1795789451.3377454,
+    "seen": 1795789589.5064888,
+    "ast_hash": "ba7a306851f119afa6d8587d21ed19a0",
+    "semantic_hash": "ba7a306851f119afa6d8587d21ed19a0"
   }
 }
