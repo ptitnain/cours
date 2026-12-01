@@ -16,7 +16,7 @@
 - `Lesson 4 - The good, the bad/` : worksheet « Sci-fi cinema : Avatar (2009) ».
 
 ## `Projet de groupe - Nyxara (Build your world)/`
-Présentation de groupe (à rendre le 2 décembre 2026) : inventer une planète, **Nyxara** (« the twilight planet where everything glows »), avec ses 3 lunes, ses 2 soleils, ses biomes (Glowveil Jungle, Shimmer Dunes, Murkmire Swamp), ses gardiens (Thornwing, Gloomjaw, Sandscythe) et les rôles (explorateurs, anthropologue, historien, directeur). Contient le **poster** (`nyxara-poster.png`) et son fichier source Blender (`.blend`).
+Présentation de groupe (à rendre le 2 décembre 2026) : inventer une planète, **Nyxara** (« the twilight planet where everything glows »), avec ses 3 lunes, ses 2 soleils, ses biomes (Glowveil Jungle, Shimmer Dunes, Murkmire Swamp), ses gardiens (Thornwing, Gloomjaw, Sandscythe) et les rôles (explorateurs, anthropologue, historien, directeur). Contient le **poster** (`nyxara-poster.png`) et son fichier source Blender (`.blend`), ainsi que la **présentation 3D** (`nyxara-presentation.html`, copie locale de l'artifact https://claude.ai/artifact/Ds95S3xdHBPvFC97cYvTTW : table holographique, hologrammes des ressources et des créatures, mode présentation pour 5 orateurs ; s'ouvre dans Chrome ou Edge, internet nécessaire pour la 3D et les polices).
 
 ## `TOEIC/`
 - `TOEIC information and tips/` : correspondance score TOEIC ↔ niveau CECRL (ex. 945 = C1).
