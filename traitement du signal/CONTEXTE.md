@@ -11,7 +11,7 @@
 - **cours5** : signaux et systèmes discrets (TFD/FFT, transformée en z, équations aux différences).
 - `TD_TNS_tout` : tous les exercices de TD.
 - **TDAO 1 à 3** sous **Scilab** : introduction à Scilab et à l'analyse de Fourier ; échantillonnage et corrélation ; filtres RII (et comparaison avec les RIF).
-- `TP 2026-2027/` : **TP1**, introduction à la carte **STM32H750B-DK** (DSP, algorithmes de traitement du signal). Le modèle de compte rendu (`.docx`) et le projet `TNS_STM32_SAI_BSP3.zip` sont restés sur Moodle.
+- `TP 2026-2027/` : **TP1**, introduction à la carte **STM32H750B-DK** (DSP, algorithmes de traitement du signal). Le modèle de compte rendu (`.docx`) et le projet `TNS_STM32_SAI_BSP3.zip` sont restés sur Moodle. Le fichier « calculs TP2 » (`.docx`, ajouté pour le TP2) est aussi resté sur Moodle.
 
 ## Liens avec les autres matières
 Les maths utiles (intégrales, fonctions périodiques, décomposition en éléments simples pour Laplace/z) sont dans `PASS remise à niveau/maths`. Le filtrage analogique (Bode, 1er ordre) est dans `PASS remise à niveau/électronique`. La carte STM32 est aussi utilisée en **architecture microprocesseur**.

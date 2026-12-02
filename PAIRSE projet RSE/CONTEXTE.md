@@ -13,10 +13,11 @@
 | `Séance 5 ...` | Agilité : établir la vision, problèmes → solutions → tâches, état d'esprit agile |
 | `Séance 6 ...` | Évaluer et mesurer son impact : **théorie du changement**, choix d'indicateurs |
 | `Séance 7 et 8 ...` | Amélioration continue (rétrospective), conduite de réunion, prise de décision éthique |
+| `Séance 9 et 10 - Raconter pour convaincre/` | Storytelling : « Choisir son accroche pour construire son storytelling » (les accroches pour faire décoller son pitch). Ajouté le 02/12/2026 |
 
 ## `EVALUATION/` (livrables à rendre)
 - **Évaluation 1** : prioriser les besoins et construire son **User Story Map**.
 - **Théorie du changement et indicateurs d'impact** : une slide en 4 parties (bénéficiaires et besoins, ...) + indicateurs.
 
 ## Restés sur Moodle
-Fiche de validation du projet (`.xlsx`), fiche introspective de constitution d'équipe, modèle de compte rendu de réunion, étude de cas « Noces d'Ici » (sprint 2), schéma des rituels Scrum, image des 17 ODD.
+Fiche de validation du projet (`.xlsx`), fiche introspective de constitution d'équipe, modèle de compte rendu de réunion, étude de cas « Noces d'Ici » (sprint 2), schéma des rituels Scrum, image des 17 ODD, canevas storytelling (`.docx`) et grille d'évaluation du storytelling (séance 9 et 10).

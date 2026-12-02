@@ -4,7 +4,7 @@
 - École : **ESIEA Paris**, cycle ingénieur, **3e année (3A) en FISA**, c'est-à-dire en alternance (apprentissage). Semestre **S05** (sept. 2026 à janv. 2027).
 - Groupes de TP FISA numérotés 34 à 39.
 - Moodle de l'école : https://learning.esiea.fr/my/ (le Moodle est la source des PDF de ce dossier).
-- Les PDF ont été récupérés depuis Moodle le 26/11/2026. Ils sont rangés par matière, puis par section Moodle (même nom que la section sur Moodle).
+- Les PDF ont été récupérés depuis Moodle le 26/11/2026 (mise à jour le 02/12/2026 ; récupération automatique chaque mercredi vers 18h). Ils sont rangés par matière, puis par section Moodle (même nom que la section sur Moodle).
 
 ## Organisation du dossier
 | Dossier | Module Moodle | Code |
@@ -35,7 +35,7 @@ Ce même format peut être réutilisé pour les autres matières.
 - Anglais renforcé (groupe C) : pas de PDF sur Moodle (seulement docx/odt/pptx).
 
 ## Relectures des quiz/TP Moodle
-Les TP et quiz faits en ligne sur Moodle (questions, mes réponses, note, correction et retour de Moodle) sont exportés en Markdown dans `<matière>/relectures quiz et TP Moodle/` : bases de données (quiz intro, QCM SQL, TP2, exercices supplémentaires), systèmes d'exploitation (TP1 à TP3), java POO (Q2.x à Q4.x, TD1 à TD3, TP1). Récupérés le 26/11/2026. Les quiz pas encore tentés (examens blancs, SE TP4, Java Q1.x...) n'ont pas de relecture.
+Les TP et quiz faits en ligne sur Moodle (questions, mes réponses, note, correction et retour de Moodle) sont exportés en Markdown dans `<matière>/relectures quiz et TP Moodle/` : bases de données (quiz intro, QCM SQL, TP2, exercices supplémentaires), systèmes d'exploitation (TP1 à TP4), java POO (Q2.x à Q4.x, TD1 à TD3, TP1, TP2). Récupérés le 26/11/2026, complétés le 02/12/2026 (SE TP4, Java TP2 « Véhicules »). Les quiz pas encore tentés (examens blancs, Java Q1.x...) n'ont pas de relecture.
 
 ## PDF scannés (sans texte)
 Certains PDF sont des images sans texte (électronique « cours 2026 » sauf Arduino, TD Bode, TP Arduino, supports d'anglais In Company U10, TOEIC Target Score, guides Remote TOEIC). Pour les étudier, il faut les ouvrir et les lire visuellement.

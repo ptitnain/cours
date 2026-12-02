@@ -11,7 +11,7 @@
   - **Cours 5** : interfaçage avec la mémoire et les E/S (types de mémoires, décodage d'adresses).
   - **Cours 6** : programmation assembleur ARM Cortex-M0+ (registres, load/store, branchements).
 - `TD/` : TD1 représentation des données, TD2 pipeline (5 étages LI/DI/LR/EX/ER), TD3 mémoire et bus.
-- `TP/` : TP0 installation de STM32CubeIDE (sous Windows) et prise en main.
+- `TP/` : TP0 installation de STM32CubeIDE (sous Windows) et prise en main ; **TP1** assembleur, débogage et fonctions ; **TP2** assembleur, tableaux et GPIO (ajoutés le 02/12/2026).
 - `Datasheets/` : manuel de programmation Cortex-M0+ (PM0223) et manuel de référence STM32L053 (1000+ pages, à consulter au besoin).
 
 Il manque un « cours 4 » sur Moodle à cette date.
